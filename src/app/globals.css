@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f172a;
+  --color-foreground: #f8fafc;
+  
+  --color-potato-50: #f0fdf4;
+  --color-potato-100: #dcfce7;
+  --color-potato-200: #bbf7d0;
+  --color-potato-300: #86efac;
+  --color-potato-400: #4ade80;
+  --color-potato-500: #22c55e;
+  --color-potato-600: #16a34a;
+  --color-potato-700: #15803d;
+  --color-potato-800: #166534;
+  --color-potato-900: #14532d;
+  --color-potato-950: #052e16;
+
+  --animate-blob: blob 7s infinite;
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+}
+
+body {
+  color: var(--color-foreground);
+  background: var(--color-background);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+@utility glass {
+  background-color: rgb(255 255 255 / 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgb(255 255 255 / 0.1);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+}
+
+@utility glass-card {
+  background-color: rgb(30 41 59 / 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(51 65 85 / 0.5);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
