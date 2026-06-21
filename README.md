@@ -6,7 +6,7 @@ To provide transparency and build trust, the application renders a **Grad-CAM (G
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Instant Diagnostics:** Upload or drag-and-drop potato leaf images to classify them as *Healthy*, *Early Blight*, or *Late Blight*.
 * **Explainable AI (XAI):** Built-in Grad-CAM visualization projects a heat map directly onto the leaf image, revealing the visual features the model used for classification.
@@ -15,7 +15,7 @@ To provide transparency and build trust, the application renders a **Grad-CAM (G
 
 ---
 
-## 🏗️ Architecture & Flow
+##  Architecture & Flow
 
 ```mermaid
 graph TD
@@ -53,7 +53,7 @@ graph TD
 
 ---
 
-## 🛠️ Getting Started
+##  Getting Started
 
 ### 1. Training the Model & Starting the Backend API
 The training and backend deployment code is documented in the Jupyter notebook:
@@ -83,7 +83,7 @@ To launch the interactive dashboard on your local machine:
 
 ---
 
-## 🎨 UI Design System
+##  UI Design System
 
 * **Theme:** Deep space glassmorphism (slate-950 background, dynamic gradient blur blobs, semi-transparent frosted cards).
 * **Color Palette:** Curated HSL tailwinds:
